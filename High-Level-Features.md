@@ -18,8 +18,13 @@
    e. Can vote to close tickets as duplicate, spam. etc.
    f. Can indulge in Vote of Confidence. Vote of Confidence is the process of judging if a ticket has been correctly closed based on the evidence provided to the User.
 #### A logged in User can create a Ticket of type (Help/Request)/Problem/Story. The location for all the Tickets are mandatory.
+#### The User information for ticket type Problem does not contain the User information. Problems is not associated to any Users. Problems are anonymous.
 #### Voting on Tickets have the following effects:
    a. More Votes ==>> More Priority
    b. More Votes ==>> More Visibility
    c. More Votes by "Sahaay Premium Members & Sahaay Permanent Members"(Dont Panic, when we say Premium it does not mean paid members it just means people who have gained a lot of coins over a time window/Past 3 Months or 6 Months etc.) ==>> More Priority and More Visibility. 
    d. More Votes to Cancel by "Sahaay Premium Members" and "Sahaay Family Members" ==>> More chances of the ticket getting cancelled.
+#### Auto Notification System : An Auto Notification is triggered in the following scenarios
+   a. As Ticket tend to go above a certain priority/Visibility.
+   b. When a corresponding group/individual is recognized to have the capability to solve a problem then the auto notification is triggered.
+These Auto Notification can be sent to Individuals/Group/Community of Users.
