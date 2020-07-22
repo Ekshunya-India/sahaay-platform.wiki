@@ -10,13 +10,14 @@
    1. Tickets that offers percentage of coins.
    1. All tickets which needs a vote of confidence.
    1. All tickets which are associated to a tag.
-#### Users can select a Ticket and do the following Actions:
+#### Users can select a Ticket and take the following Actions:
    1. Can Vote on the ticket. 
    1. Can curate the tickets for it to be more meaningful. Add appropriate tags to the Ticket, add appropriate individuals/groups who are known to help/solve these kind of issues. Campaign the issue on social media etc.
    1. Can pledge to solve it. paying
    1. If the ticket is one which he has already pledge help then user shall give regular updates and final proof of solving. Users will not penalized for not completing tickets. Its understandable.
    1. Can vote to close tickets as duplicate, spam. etc.
    1. Can indulge in Vote of Confidence. Vote of Confidence is the process of judging if a ticket has been correctly closed based on the evidence provided to the User.
+   1. Can create an online campaign for Solving a problem, Helping other people etc.
 #### A logged in User can create a Ticket of type (Help/Request)/Problem/Story. The location for all the Tickets are mandatory.
 #### The User information for ticket type Problem does not contain the User information. Problems is not associated to any Users. Problems are anonymous.
 #### Voting on Tickets have the following effects:
