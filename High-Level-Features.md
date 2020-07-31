@@ -29,4 +29,16 @@
    1. As Ticket tend to go above a certain priority/Visibility.
    1. When a corresponding group/individual is recognized to have the capability to solve a problem then the auto notification is triggered.
 These Auto Notification can be sent to Individuals/Group/Community of Users.
-#### Auto Reward System : There is an Auto Reward system for contributing to the system. The Long term goal is for the holders of the coins to make some kind of profit from it. Like a share which keeps paying dividends.
+#### Anonymus Auto Reward System : There is an Auto Reward system for contributing to the system. The Long term goal is for the holders of the coins to make some kind of profit from it. Like a share which keeps paying dividends.
+#### Karma Reward System : There is a karma reward system in place for contributors to earn. Following are the features, 
+   1. More the Karma,more the weightage of votes in the sahaay-platform.
+   1. Karma reward and sahaay coins are two things that a contributor earns for his contributions.
+   1. The difference between Karma points and Sahaay Coins is that Karma Points gives power in the platform while Sahaay coins gives back money. Karma Points gives weightage in all kinds of voting in the platform but sahaay coins gives back the earnings from the platform. Sahaay coins are transferable to other users but Karma points are non transferable.
+   1. Karma Reward System are always earned and Sahaay coins can be brought.
+#### Sahaay Premium Members are time based sliding window. 
+   1. The past 24 - 36 months highest contributions in karma will get the the badge of sahaay premium. This is a sliding window.
+   1. The votes of these members are considered *[3-10] times more priority than normal people
+#### Sahaay Family Members:
+   1. This needs to be more properly defined. [The power of these people still needs to be defined well.]
+   1. The theory is that "Sahaay Family Members" is Contributors which was considered an extra-ordinary ticket or contribution.
+   1. These members can be members who are Highest Civilian honorary award like "Padmabhushan" in India etc. 
