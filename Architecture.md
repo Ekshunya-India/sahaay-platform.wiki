@@ -6,10 +6,10 @@ Following is the updated Micro-Service Architecture that will be used based on t
 
 please have a look at the following Light-4J documentation for us to decide to move from Springboot application to Light-4J
 
-[Gateway-Architecture](https://www.networknt.com/architecture/gateway/)
-[Why-Not-Spring](https://www.networknt.com/architecture/spring-is-bloated/)
-[Light 4J Chasis](https://www.networknt.com/architecture/service-mesh-plus/)
-[Light 4J Inbuilt Security](https://www.networknt.com/architecture/security/)
+1. [Gateway-Architecture](https://www.networknt.com/architecture/gateway/)
+1. [Why-Not-Spring](https://www.networknt.com/architecture/spring-is-bloated/)
+1. [Light 4J Chasis](https://www.networknt.com/architecture/service-mesh-plus/)
+1. [Light 4J Inbuilt Security](https://www.networknt.com/architecture/security/)
 
 ![Current-Architecture-View](https://user-images.githubusercontent.com/5641222/90923673-b45d2d80-e40b-11ea-826a-6ca80e8b0a32.png)
 
