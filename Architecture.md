@@ -1,3 +1,16 @@
+After looking for the best API framework with regards to lightweight in memory and high in throughput i came upon Light-4j Micro service chassis. Light-4J promises better throughput and lighter weight corresponding to memory and CPU. 
+
+Following is the updated Micro-Service Architecture that will be used based on the Light-4J Chasis.
+
+![Architecture-Image]("https://user-images.githubusercontent.com/5641222/90849702-7d483700-e38d-11ea-9b49-e7bde4f8cacf.png")
+
+please have a look at the following Light-4J documentation for us to decide to move from Springboot application to Light-4J
+
+https://www.networknt.com/architecture/gateway/
+https://www.networknt.com/architecture/spring-is-bloated/
+https://www.networknt.com/architecture/service-mesh-plus/
+https://www.networknt.com/architecture/security/
+
 Following is the simple Architecture of the Sahaay Platform.
 
 ![Architecture-Image](https://user-images.githubusercontent.com/5641222/88141009-6b4d6a00-cc10-11ea-99f6-821b05ed56d5.png)
