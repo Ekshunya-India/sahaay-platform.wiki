@@ -2,7 +2,7 @@ After looking for the best API framework with regards to lightweight in memory a
 
 Following is the updated Micro-Service Architecture that will be used based on the Light-4J Chasis.
 
-![Architecture-Image]("https://user-images.githubusercontent.com/5641222/90849702-7d483700-e38d-11ea-9b49-e7bde4f8cacf.png")
+![Architecture-Image](https://user-images.githubusercontent.com/5641222/90849702-7d483700-e38d-11ea-9b49-e7bde4f8cacf.png)
 
 please have a look at the following Light-4J documentation for us to decide to move from Springboot application to Light-4J
 
