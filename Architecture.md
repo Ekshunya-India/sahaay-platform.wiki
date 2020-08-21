@@ -15,6 +15,9 @@ please have a look at the following Light-4J documentation for us to decide to m
 
 Make the levels(Electoral ward,District,Taluk,State, Country) Hierarchy configurable. This will make the platform configurable to different countries.
 
+Each induvisual Micro-Services will be hosted with light-4J chassis which will also have other cross cutting concerns answered.
+![Contents of micro-services chasis](https://user-images.githubusercontent.com/5641222/90927186-30f30a80-e412-11ea-9d18-1de0811f5602.png)
+
 The platform data design should also allow new configuration being added to the platform work without breaking any working of the current ones.
 
 There should be a top level BDD suite to test the accommodation of Hierarchy as configurable levels.
