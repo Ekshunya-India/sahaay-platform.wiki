@@ -11,8 +11,6 @@ please have a look at the following Light-4J documentation for us to decide to m
 1. [Light 4J Chasis](https://www.networknt.com/architecture/service-mesh-plus/)
 1. [Light 4J Inbuilt Security](https://www.networknt.com/architecture/security/)
 
-![Current-Architecture-View](https://user-images.githubusercontent.com/5641222/90923673-b45d2d80-e40b-11ea-826a-6ca80e8b0a32.png)
-
 Make the levels(Electoral ward,District,Taluk,State, Country) Hierarchy configurable. This will make the platform configurable to different countries.
 
 Each induvisual Micro-Services will be hosted with light-4J chassis which will also have other cross cutting concerns answered.
